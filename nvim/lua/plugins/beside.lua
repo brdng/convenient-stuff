@@ -3,6 +3,8 @@ return {
 	{
 		'mariocesar/beside.nvim',
 		cmd = 'Beside',
-		opts = {}
+		opts = {
+			width = 0.5,
+		}
 	},
 }
