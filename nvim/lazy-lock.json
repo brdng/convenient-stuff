@@ -1,0 +1,4 @@
+{
+  "beside.nvim": { "branch": "main", "commit": "5686b86da2bd0c2ec85946aa9ace7e692d172d7d" },
+  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" }
+}
